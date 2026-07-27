@@ -1,0 +1,30 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Gradle and Build waste
+.gradle/
+build/
+*/build/
+
+# IDE and Metadata
+.idea/
+*.iml
+.DS_Store
+
+# Native build
+.externalNativeBuild
+.cxx/
+
+# Security vulnerabilities (Keys, Env)
+*.jks
+*.keystore
+*.env
+
+# Logs
+*.log
+captures/
